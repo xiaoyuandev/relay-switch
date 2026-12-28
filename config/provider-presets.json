@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-06-08",
+  "updated_at": "2026-12-28",
   "presets": [
     {
       "name": "apikey",
@@ -42,6 +42,10 @@
     {
       "name": "阿里百炼",
       "base_url": "https://dashscope.aliyuncs.com/compatible-mode"
+    },
+    {
+      "name": "Vooqi API (伍六七API)",
+      "base_url": "https://vooqi.xyz/v1"
     }
   ]
 }
